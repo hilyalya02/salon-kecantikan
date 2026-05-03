@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Booking Salon</title>
+
+  <link rel="stylesheet" href="css/style-booking.css">
+
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+
+  <div class="sidebar">
+
+    <h2>Phie's Salon</h2>
+
+    <div class="menu">
+
+      <button onclick="showContent('dashboard')">
+        🏠 Dashboard
+      </button>
+
+      <button onclick="showContent('treatment')">
+        💅 Treatment
+      </button>
+
+      <a href="login.html" style="text-decoration:none;">
+        <button style="width:100%;">
+          🚪 Keluar
+        </button>
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- MAIN CONTENT -->
+
+  <div class="main-content">
+
+    <!-- DASHBOARD -->
+
+    <div class="content-box active" id="dashboard">
+
+      <h1>Dashboard Booking</h1>
+
+      <p>
+        Selamat datang di halaman dashboard
+        Phie's Salon ✨
+      </p>
+
+      <p>
+        Silahkan pilih menu treatment untuk
+        melihat daftar layanan salon.
+      </p>
+
+    </div>
+
+    <!-- TREATMENT -->
+
+    <div class="content-box" id="treatment">
+
+      <h1>Daftar Treatment</h1>
+
+      <table>
+
+        <tr>
+          <th>No</th>
+          <th>Treatment</th>
+          <th>Harga</th>
+          <th>Durasi</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Hair Cut</td>
+          <td>Rp100.000</td>
+          <td>45 Menit</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Facial Treatment</td>
+          <td>Rp250.000</td>
+          <td>1 Jam</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Wedding Makeup</td>
+          <td>Rp500.000</td>
+          <td>3 Jam</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Creambath</td>
+          <td>Rp150.000</td>
+          <td>1 Jam</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Nail Art</td>
+          <td>Rp120.000</td>
+          <td>40 Menit</td>
+        </tr>
+
+      </table>
+
+      <div class="btn-area">
+
+        <a href="form-booking.html">
+          <button class="btn">
+            + Booking Sekarang
+          </button>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    function showContent(id){
+
+      const contents =
+      document.querySelectorAll('.content-box');
+
+      contents.forEach(content => {
+        content.classList.remove('active');
+      });
+
+      document
+      .getElementById(id)
+      .classList.add('active');
+
+    }
+
+  </script>
+
+</body>
+</html>

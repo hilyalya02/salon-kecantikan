@@ -1,0 +1,265 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#fff5fa;
+  color:#444;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+  width:240px;
+  height:100vh;
+  background:linear-gradient(180deg,#ff69b4,#ff9ac2);
+  position:fixed;
+  left:0;
+  top:0;
+  padding:40px 20px;
+  color:white;
+}
+
+.sidebar h2{
+  text-align:center;
+  margin-bottom:50px;
+  font-size:28px;
+}
+
+.menu{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.menu button{
+  border:none;
+  background:rgba(255,255,255,0.15);
+  color:white;
+  padding:14px;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+  transition:0.3s;
+  text-align:left;
+}
+
+.menu button:hover{
+  background:white;
+  color:#ff4f8b;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content{
+  margin-left:240px;
+  padding:40px;
+}
+
+.content-box{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 20px rgba(255,105,180,0.1);
+  display:none;
+}
+
+.content-box.active{
+  display:block;
+}
+
+.content-box h1{
+  color:#ff4f8b;
+  margin-bottom:15px;
+  font-size:38px;
+}
+
+.content-box p{
+  color:#777;
+  line-height:1.8;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+  background:linear-gradient(135deg,#ff69b4,#ffb3d1);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+header h1{
+  font-size:45px;
+  margin-bottom:10px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.booking-section{
+  padding:80px 8%;
+}
+
+.section-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.section-title h2{
+  color:#ff4f8b;
+  font-size:35px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:25px;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(255,105,180,0.1);
+}
+
+table th{
+  background:#ff9ac2;
+  color:white;
+}
+
+table th,
+table td{
+  padding:18px;
+  text-align:center;
+  border-bottom:1px solid #ffd6e7;
+}
+
+table tr:hover{
+  background:#fff0f5;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-area{
+  margin-top:30px;
+}
+
+.btn,
+.add-btn button,
+form button{
+  padding:14px 28px;
+  border:none;
+  border-radius:50px;
+  background:linear-gradient(135deg,#ff69b4,#ff8fc7);
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover,
+.add-btn button:hover,
+form button:hover{
+  transform:translateY(-5px);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-container{
+  display:none;
+  margin-top:40px;
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 20px rgba(255,105,180,0.1);
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+label{
+  color:#ff4f8b;
+  font-weight:600;
+}
+
+input,
+select,
+textarea{
+  padding:14px;
+  border:1px solid #ffc0cb;
+  border-radius:12px;
+  outline:none;
+}
+
+textarea{
+  resize:none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+  margin-top:60px;
+  background:#ff9ac2;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+  }
+
+  .main-content{
+    margin-left:0;
+  }
+
+  .menu{
+    flex-direction:row;
+    flex-wrap:wrap;
+  }
+
+  .section-title{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  header h1{
+    font-size:35px;
+  }
+
+}

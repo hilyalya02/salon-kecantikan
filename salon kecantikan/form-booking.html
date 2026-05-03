@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Booking Salon</title>
+
+  <link rel="stylesheet" href="css/style-booking.css">
+
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>Data Booking Salon</h1>
+
+    <p>
+      Daftar customer yang telah melakukan booking
+    </p>
+
+  </header>
+
+  <!-- BOOKING SECTION -->
+
+  <section class="booking-section">
+
+    <div class="section-title">
+
+      <h2>Daftar Booking</h2>
+
+      <div class="add-btn">
+
+        <button onclick="showForm()">
+          + Tambah Booking
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- TABLE -->
+
+    <table>
+
+      <tr>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Treatment</th>
+        <th>Tanggal</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>1</td>
+        <td>Ainun</td>
+        <td>Hair Cut</td>
+        <td>02 Mei 2026</td>
+        <td>Confirmed</td>
+      </tr>
+
+      <tr>
+        <td>2</td>
+        <td>Salsa</td>
+        <td>Facial Treatment</td>
+        <td>04 Mei 2026</td>
+        <td>Waiting</td>
+      </tr>
+
+      <tr>
+        <td>3</td>
+        <td>Nabila</td>
+        <td>Wedding Makeup</td>
+        <td>05 Mei 2026</td>
+        <td>Confirmed</td>
+      </tr>
+
+    </table>
+
+    <!-- FORM -->
+
+    <div class="form-container" id="bookingForm">
+
+      <form>
+
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama lengkap" required>
+
+        <label>No HP</label>
+        <input type="number" placeholder="Masukkan nomor HP" required>
+
+        <label>Pilih Treatment</label>
+
+        <select required>
+          <option value="">-- Pilih Treatment --</option>
+          <option>Hair Cut</option>
+          <option>Facial Treatment</option>
+          <option>Wedding Makeup</option>
+          <option>Creambath</option>
+          <option>Nail Art</option>
+        </select>
+
+        <label>Tanggal Booking</label>
+        <input type="date" required>
+
+        <label>Catatan</label>
+        <textarea rows="5" placeholder="Tambahkan catatan"></textarea>
+
+        <button type="submit">
+          Simpan Booking
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>&copy; 2026 Phie's Salon</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+
+    function showForm(){
+      document.getElementById("bookingForm").style.display = "block";
+    }
+
+  </script>
+
+</body>
+</html>
